@@ -37,13 +37,13 @@ These schemas answer: *"What is this solution worth to this specific customer, a
 
 ### [`pricing-models`](https://github.com/The-Value-Project/pricing-models)
 
-Schemas and a full specification for sales-led pricing, deal configuration, and invoice generation.
+Schemas, a calculation specification and a conformance suite for sales-led pricing, deal configuration, and invoice generation. Release 2.0.0 defines how the price is calculated, so that two conforming engines produce the same invoice.
 
 | Schema | Version | Description |
 |---|---|---|
-| `PricingModel` | 1.0.0 | Vendor's complete pricing — modules, tiers, plans, discounts, credit types, business rules |
-| `DealConfiguration` | 1.0.0 | Customer-specific deal referencing a PricingModel instance |
-| `InvoiceStatement` | 1.0.0 | Deterministic, auditable computed output — line items, adjustments, entitlement summary |
+| `PricingModel` | 2.0.0 | Vendor's complete pricing — modules, tiers, commitment plans, discounts, credit types, business rules |
+| `DealConfiguration` | 2.0.0 | Customer-specific deal referencing a PricingModel instance |
+| `InvoiceStatement` | 2.0.0 | Deterministic, auditable computed output — line items, adjustments, entitlement summary |
 
 These schemas answer: *"Given what this customer wants to buy, what do they owe, and why?"*
 
@@ -92,9 +92,9 @@ The cross-repo join key: `ValueModel.tiers_and_modules[].name` corresponds to `P
 | Content | License | SPDX |
 |---|---|---|
 | JSON schemas (`schemas/`) | Apache License 2.0 | `Apache-2.0` |
-| Specifications, docs, examples (`spec/`, `README.md`, `examples/`) | Creative Commons Attribution 4.0 | `CC-BY-4.0` |
+| Specifications and docs (`spec/`, `README.md`) | Creative Commons Attribution 4.0 | `CC-BY-4.0` |
 
-Each repo contains `LICENSE-CODE` (Apache 2.0 full text) and `LICENSE-DOCS` (CC BY 4.0 full text).
+Examples (`examples/`) are Apache-2.0 in `pricing-models` and CC BY 4.0 in `value-models`. Each repo contains `LICENSE-CODE` (Apache 2.0 full text) and `LICENSE-DOCS` (CC BY 4.0 full text).
 
 ---
 
